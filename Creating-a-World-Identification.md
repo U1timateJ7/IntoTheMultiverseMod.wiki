@@ -1,4 +1,3 @@
-# Creating a World Identification
 Supported dimensions are registered through the data pack registry `multiverse:world_identification`.
 
 Place your file here: `<pack folder>\data\<namespace>\multiverse\world_identifications\<name>.json`
