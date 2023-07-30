@@ -13,7 +13,7 @@ Below is a list of each field and their possible values:
 - `warningLines`: A list of text to be displayed as a warning. Defaults to an empty list. ex: `["This dimension has a corrosive ocean.", "Exploration is not advised."]`, `["If you go here, you will simply die."]`
 - `rarity`: How common your dimension is with a dimensional pearl. Accepted values: `"common"`, `"rare"`, `"epic"`, `"legendary"`. Epic and Legendary dimensions can't be obtained through trading, and Legendary dimensions can't be viewed in the world hopper.
 - `icon`: The item displayed in the world hopper for this dimension. If item doesn't exist, no item will display. Format: `{"item": "<item id>", "data": {<item nbt data (optional)>}}`
-- `imageCount`: How many images to cycle through in the world hopper. Defaults to 1. Images supplied by resource pack to directory `<pack folder>\assets\<dimension namespace>\textures\gui\dimensions\<dimension id>\<number>.png`.
+- `imageCount`: How many images to cycle through in the world hopper. Defaults to 1. Images supplied by resource pack to directory `<pack folder>\assets\<dimension namespace>\textures\gui\dimensions\<dimension id>\<number>.png`. If there is no image for a dimension, a placeholder image is used instead.
 - `requiredMod`: The mod id of any mod requirements. Optional. ex: `twilightforest`, `the_aether`
 
 [World Identification Example (Twilight Forest)](https://pastebin.com/WGv19sD3)
