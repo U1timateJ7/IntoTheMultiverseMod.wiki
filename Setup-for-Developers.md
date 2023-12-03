@@ -7,7 +7,7 @@ repositories {
         url = 'https://maven.tintankgames.net/'
     }
     maven {
-        name = 'TerraformersMC"
+        name = 'TerraformersMC'
         url = 'https://maven.terraformersmc.com/'
     }
     maven {
