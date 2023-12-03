@@ -23,7 +23,7 @@ repositories {
 And then add Into the Multiverse as a dependency:
 ```gradle
 dependencies {
-    modImplementation "com.archedring:Multiverse:${multiverse-version}-fabric-${minecraft-version}"
+    modImplementation "com.archedring:Multiverse:${multiverse_version}-fabric-${minecraft_version}"
 }
 ```
 
@@ -43,6 +43,6 @@ repositories {
 And then add Into the Multiverse as a dependency:
 ```gradle
 dependencies {
-    implementation fg.deobf("com.archedring:Multiverse:${multiverse-version}-forge-${minecraft-version}")
+    implementation fg.deobf("com.archedring:Multiverse:${multiverse_version}-forge-${minecraft_version}")
 }
 ```
