@@ -1,6 +1,6 @@
 Supported dimensions are registered through the data pack registry `multiverse:world_identification`.
 
-Place your file here: `<pack folder>\data\<namespace>\multiverse\world_identifications\<name>.json`
+Place your file here: `<pack folder>\data\<namespace>\multiverse\world_identification\<name>.json`
 
 ## The World Identification Layout
 Below is a list of each field and their possible values:
